@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What&rsquo;s on &mdash; National Basketball Arena</title>
+<meta name="description" content="Upcoming events at the National Basketball Arena, Tymon Park, Dublin 24.">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0B7C42">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#0B7C42; --green-dk:#06582F; --green-lt:#E7F1EA;
+  --ink:#10161A; --ink-60:#55606A; --line:#DCE2E0;
+  --paper:#FFFFFF; --paper-2:#F4F7F5; --maple:#C4863C; --red:#C3341F; --red-lt:#FBE6E2;
+  --display:"Outfit",system-ui,sans-serif;
+  --body:"IBM Plex Sans",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --wrap:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.04;letter-spacing:-.01em;text-transform:uppercase}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--green);display:flex;align-items:center;gap:10px}
+.eyebrow::after{content:"";height:1px;flex:1;background:var(--line)}
+.mark{display:block;flex-shrink:0}
+.masthead{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.masthead .wrap{display:flex;align-items:center;gap:26px;height:76px;position:relative}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand b{font-family:var(--display);font-weight:700;font-size:13.5px;letter-spacing:.06em;text-transform:uppercase;line-height:1.18}
+.brand span{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.15em;color:var(--ink-60);font-weight:400;text-transform:none}
+nav{margin-left:auto;display:flex;gap:24px}
+nav a{font-size:14px;text-decoration:none;color:var(--ink-60);font-weight:500;padding:4px 0;border-bottom:2px solid transparent;transition:.15s}
+nav a:hover,nav a:focus-visible{color:var(--ink);border-bottom-color:var(--green)}
+nav a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--green)}
+.btn{display:inline-block;font-family:var(--body);font-weight:600;font-size:15px;background:var(--green);color:#fff;text-decoration:none;padding:12px 22px;border:0;cursor:pointer;transition:.15s;text-align:center}
+.btn:hover,.btn:focus-visible{background:var(--green-dk)}
+.btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--ink);color:#fff}
+.menu-btn{display:none;margin-left:auto;background:none;border:1px solid var(--line);padding:8px 12px;font-family:var(--mono);font-size:12px;cursor:pointer}
+.page-head{padding:clamp(40px,6vw,68px) 0 clamp(28px,4vw,44px)}
+.page-head h1{font-size:clamp(34px,4.6vw,58px);font-weight:800;margin-top:16px}
+.page-head p{margin-top:18px;color:var(--ink-60);max-width:56ch}
+.page-head .cta{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
+footer{background:var(--ink);color:#fff;padding:56px 0 34px;margin-top:clamp(56px,7vw,96px)}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}
+footer h4{font-family:var(--mono);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:#8A959C;margin-bottom:14px;font-weight:400}
+footer a{display:block;color:#fff;text-decoration:none;font-size:14.5px;padding:5px 0;opacity:.85}
+footer a:hover{opacity:1;text-decoration:underline}
+.colophon{grid-column:1/-1;border-top:1px solid #262E34;margin-top:24px;padding-top:20px;font-family:var(--mono);font-size:11px;color:#8A959C;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (max-width:920px){
+  footer .wrap{grid-template-columns:1fr 1fr}
+  nav{display:none}
+  nav.open{display:flex;position:absolute;top:76px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:8px 24px 20px;border-bottom:1px solid var(--line);z-index:60}
+  nav.open a{padding:12px 0;border-bottom:1px solid var(--line)}
+  .menu-btn{display:block}
+  .masthead .btn{display:none}
+}
+
+.ev-tag{display:inline-block;font-family:var(--mono);font-size:10px;letter-spacing:.13em;text-transform:uppercase;
+  padding:4px 9px;color:#fff;background:var(--green)}
+.tag-sport{background:#57A97B}.tag-conf{background:var(--ink)}.tag-expo{background:var(--maple)}
+.tag-private{background:#B7BFBC;color:var(--ink)}
+.tix{border:1px solid var(--line);background:var(--paper-2);padding:18px;display:flex;flex-direction:column;gap:14px}
+.tix-price{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap}
+.tix-price span{font-family:var(--mono);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-60)}
+.tix-price b{font-family:var(--display);font-weight:800;font-size:30px;line-height:1}
+.tix .btn{width:100%}
+.tix.out{background:var(--red-lt);border-color:var(--red)}
+.tix.out .tix-price span{color:var(--red)}
+.tix.out .tix-price b{color:var(--red);text-decoration:line-through;text-decoration-thickness:2px;text-underline-offset:3px}
+.soldout{display:block;width:100%;background:var(--red);color:#fff;font-family:var(--display);font-weight:800;
+  font-size:15px;letter-spacing:.12em;text-transform:uppercase;padding:13px 10px;text-align:center;cursor:not-allowed}
+
+.filters{display:flex;flex-wrap:wrap;gap:8px;padding:26px 0 0;border-top:1px solid var(--line)}
+.filter{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;
+  background:#fff;border:1px solid var(--line);color:var(--ink-60);padding:9px 14px;cursor:pointer;transition:.15s}
+.filter:hover{color:var(--ink);border-color:var(--ink-60)}
+.filter[aria-pressed="true"]{background:var(--green);color:#fff;border-color:var(--green)}
+.events{display:flex;flex-direction:column;gap:1px;background:var(--line);border:1px solid var(--line);margin-top:28px}
+.ev-card{background:#fff;display:grid;grid-template-columns:96px 1fr 214px;gap:clamp(16px,2.5vw,32px);
+  padding:26px;align-items:start}
+.ev-card[hidden]{display:none}
+.ev-date{text-align:center;border:1px solid var(--line);padding:10px 4px 12px}
+.ev-date .dd{display:block;font-family:var(--display);font-weight:800;font-size:32px;line-height:1}
+.ev-date .mm{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-60);margin-top:5px}
+.ev-date .yy{display:block;font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;color:var(--ink-60);margin-top:2px}
+.ev-body h2{font-size:21px;margin-top:11px;text-transform:none;letter-spacing:-.005em}
+.ev-when{font-family:var(--mono);font-size:11.5px;color:var(--ink-60);margin-top:8px;letter-spacing:.03em}
+.ev-body p.blurb{margin-top:12px;font-size:15.5px;color:var(--ink-60);max-width:56ch}
+.hire-strip{background:var(--green);color:#fff;padding:clamp(28px,4vw,44px) 0;margin-top:clamp(40px,5vw,64px)}
+.hire-strip .wrap{display:grid;grid-template-columns:1fr auto;gap:26px;align-items:center}
+.hire-strip h2{font-size:clamp(21px,2.6vw,29px);font-weight:800;max-width:22ch}
+.hire-strip .btn{background:#fff;color:var(--green)}
+.hire-strip .btn:hover{background:var(--ink);color:#fff}
+.empty{background:#fff;padding:40px 26px;text-align:center;color:var(--ink-60);font-size:15.5px}
+@media (max-width:900px){
+  .ev-card{grid-template-columns:78px 1fr}
+  .tix{grid-column:1/-1}
+  .hire-strip .wrap{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="National Basketball Arena, home">
+      <svg class="mark" width="44" height="44" viewBox="0 0 100 100" aria-hidden="true">
+        <rect width="100" height="100" fill="#0B7C42"/>
+        <g clip-path="url(#bcwo)">
+          <circle cx="50" cy="50" r="34" fill="#fff"/>
+          <g stroke="#0B7C42" fill="none">
+            <path d="M34 16 C 20 34, 20 66, 34 84" stroke-width="2.2"/>
+            <path d="M42 15 C 32 34, 32 66, 42 85" stroke-width="2.6"/>
+            <path d="M50 15 C 46 34, 46 66, 50 85" stroke-width="3"/>
+            <path d="M58 15 C 60 34, 60 66, 58 85" stroke-width="3.4"/>
+            <path d="M66 16 C 74 34, 74 66, 66 84" stroke-width="3.8"/>
+            <path d="M74 20 C 86 36, 86 64, 74 80" stroke-width="4.2"/>
+            <path d="M80 25 C 94 38, 94 62, 80 75" stroke-width="4.6"/>
+          </g>
+        </g>
+        <defs><clipPath id="bcwo"><circle cx="50" cy="50" r="34"/></clipPath></defs>
+      </svg>
+      <b>National<br>Basketball Arena<span>Tymon Park &middot; Dublin 24</span></b>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="index.html#spaces">Spaces</a>
+      <a href="index.html#spec">Technical</a>
+      <a href="redevelopment.html">Redevelopment</a>
+      <a href="whats-on.html" aria-current="page">What&rsquo;s on</a>
+      <a href="calendar.html">Availability</a>
+    </nav>
+    <a class="btn" href="index.html#enquire">Contact us</a>
+  </div>
+</header>
+<main>
+  <div class="wrap page-head">
+    <p class="eyebrow">What&rsquo;s on</p>
+    <h1>Upcoming events</h1>
+    <p>Everything open to the public at the Arena over the coming months. Parking is free and there are 500 spaces on site.</p>
+    <div class="filters" role="group" aria-label="Filter events by type">
+      <button class="filter" data-cat="all" aria-pressed="true">All events</button>
+      <button class="filter" data-cat="bball" aria-pressed="false">Basketball</button>
+      <button class="filter" data-cat="sport" aria-pressed="false">Sport</button>
+      <button class="filter" data-cat="conf" aria-pressed="false">Conference</button>
+      <button class="filter" data-cat="expo" aria-pressed="false">Exhibition</button>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="events" id="events">
+      <p class="empty" id="loading">Loading events&hellip;</p>
+      <p class="empty" id="empty" hidden>No events in that category right now. Try another filter.</p>
+    </div>
+  </div>
+  <section class="hire-strip">
+    <div class="wrap">
+      <h2>Running an event of your own?</h2>
+      <a class="btn" href="calendar.html">See available dates</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <h4>National Basketball Arena</h4>
+      <p style="font-size:15px;line-height:1.6;opacity:.85">Tymon Park, Dublin, D24 N449<br>+353 1 459 0211<br>arenabookings@ireland.basketball</p>
+    </div>
+    <div>
+      <h4>Hire the venue</h4>
+      <a href="calendar.html">Availability</a>
+      <a href="index.html#spaces">Spaces</a>
+      <a href="index.html#spec">Technical spec</a>
+      <a href="redevelopment.html">Redevelopment</a>
+      <a href="index.html#enquire">Check a date</a>
+    </div>
+    <div>
+      <h4>Basketball</h4>
+      <a href="whats-on.html">What&rsquo;s on</a>
+      <a href="https://ireland.basketball/tickets">Tickets</a>
+      <a href="https://ireland.basketball/internationalfixtures">Fixtures</a>
+      <a href="https://ireland.basketball/">Basketball Ireland</a>
+    </div>
+    <div class="colophon">
+      <span>A not-for-profit venue owned by Basketball Ireland</span>
+      <span>Privacy &middot; Accessibility</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var mb=document.getElementById("menuBtn"),nv=document.getElementById("nav");
+  if(mb) mb.addEventListener("click",function(){
+    var open=nv.classList.toggle("open");
+    mb.setAttribute("aria-expanded",String(open));
+    mb.textContent=open?"Close":"Menu";
+  });
+})();
+</script>
+
+<script>
+(function(){
+  var MON=["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"];
+  var TAGCLASS={bball:"",sport:"tag-sport",conf:"tag-conf",expo:"tag-expo"};
+  var CATLABEL={bball:"Basketball",sport:"Sport",conf:"Conference",expo:"Exhibition"};
+
+  var host=document.getElementById("events"),
+      empty=document.getElementById("empty"),
+      loading=document.getElementById("loading"),
+      btns=[].slice.call(document.querySelectorAll(".filter")),
+      cards=[];
+
+  function el(tag,cls,text){
+    var e=document.createElement(tag);
+    if(cls)e.className=cls;
+    if(text!=null)e.textContent=text;   // never innerHTML — sheet data is untrusted
+    return e;
+  }
+
+  function card(e){
+    var s=e.start.split("-"), en=(e.end||e.start).split("-");
+    var art=el("article","ev-card"); art.dataset.cat=e.category;
+
+    var d=el("div","ev-date");
+    d.appendChild(el("span","dd", en[2]!==s[2] ? Number(s[2])+"\u2013"+Number(en[2]) : Number(s[2])));
+    d.appendChild(el("span","mm",MON[Number(s[1])-1]));
+    d.appendChild(el("span","yy",s[0]));
+    art.appendChild(d);
+
+    var body=el("div","ev-body");
+    body.appendChild(el("span","ev-tag "+(TAGCLASS[e.category]||""),
+                        CATLABEL[e.category]||e.category));
+    body.appendChild(el("h2",null,e.title));
+    if(e.time)  body.appendChild(el("p","ev-when",e.time));
+    if(e.blurb) body.appendChild(el("p","blurb",e.blurb));
+    art.appendChild(body);
+
+    var tix=el("div","tix"+(e.status==="soldout"?" out":""));
+    var pr=el("p","tix-price");
+    pr.appendChild(el("span",null,"From"));
+    pr.appendChild(el("b",null,e.price||""));
+    tix.appendChild(pr);
+    if(e.status==="soldout"){
+      var so=el("span","soldout","Sold out"); so.setAttribute("role","status");
+      tix.appendChild(so);
+    } else if(e.ticketUrl){
+      var buy=el("a","btn","Buy tickets"); buy.href=e.ticketUrl; buy.rel="noopener";
+      tix.appendChild(buy);
+    }
+    art.appendChild(tix);
+    return art;
+  }
+
+  function filter(cat){
+    var shown=0;
+    cards.forEach(function(c){
+      var on=(cat==="all"||c.dataset.cat===cat);
+      c.hidden=!on; if(on)shown++;
+    });
+    empty.hidden=shown>0;
+  }
+  btns.forEach(function(b){
+    b.addEventListener("click",function(){
+      btns.forEach(function(o){ o.setAttribute("aria-pressed",String(o===b)); });
+      filter(b.dataset.cat);
+    });
+  });
+
+  var today=new Date(); today.setHours(0,0,0,0);
+
+  fetch("data/events.json",{cache:"no-cache"})
+    .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function(data){
+      loading.remove();
+      // public events only, past events dropped, soonest first
+      (data.events||[])
+        .filter(function(e){ return e.public && new Date((e.end||e.start)+"T23:59:59")>=today; })
+        .sort(function(a,b){ return a.start.localeCompare(b.start); })
+        .forEach(function(e){
+          var c=card(e); cards.push(c); host.insertBefore(c,empty);
+        });
+      if(!cards.length){
+        empty.textContent="No public events listed at the moment. Check back soon.";
+        empty.hidden=false;
+      }
+    })
+    .catch(function(){
+      loading.textContent="We can\u2019t load events just now \u2014 "+
+        "please call +353 1 459 0211 or email arenabookings@ireland.basketball.";
+    });
+})();
+</script>
+
+<!-- ============ CHAT ASSISTANT ============ -->
+<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet">
+<style>
+  :root{
+    /* brand */
+    --chat--color-primary:#0B7C42;
+    --chat--color-primary-shade-50:#096F3B;
+    --chat--color-primary-shade-100:#06582F;
+    --chat--color-secondary:#0B7C42;
+    --chat--color-secondary-shade-50:#096F3B;
+    --chat--color-white:#ffffff;
+    --chat--color-light:#F4F7F5;
+    --chat--color-light-shade-50:#EDF1EF;
+    --chat--color-light-shade-100:#DCE2E0;
+    --chat--color-medium:#DCE2E0;
+    --chat--color-dark:#10161A;
+    --chat--color-disabled:#8A959C;
+    --chat--color-typing:#55606A;
+
+    --chat--spacing:1rem;
+    --chat--border-radius:0px;              /* square, like the site */
+    --chat--transition-duration:.15s;
+
+    --chat--window--width:400px;
+    --chat--window--height:600px;
+
+    --chat--header--background:#0B7C42;
+    --chat--header--color:#ffffff;
+    --chat--heading--font-size:1.05rem;
+    --chat--subtitle--font-size:.8rem;
+    --chat--subtitle--line-height:1.5;
+
+    --chat--toggle--background:#0B7C42;
+    --chat--toggle--hover--background:#06582F;
+    --chat--toggle--active--background:#10161A;
+    --chat--toggle--color:#ffffff;
+    --chat--toggle--size:60px;
+
+    /* visitor: white text in a green box */
+    --chat--message--user--background:#0B7C42;
+    --chat--message--user--color:#ffffff;
+    --chat--message--user--border:none;
+
+    /* assistant: black text in a white box */
+    --chat--message--bot--background:#ffffff;
+    --chat--message--bot--color:#10161A;
+    --chat--message--bot--border:1px solid #DCE2E0;
+
+    --chat--message--font-size:.95rem;
+    --chat--message--padding:.85rem 1rem;
+    --chat--message--border-radius:0px;
+    --chat--message-line-height:1.55;
+
+    --chat--textarea--height:52px;
+    --chat--input--background:#ffffff;
+    --chat--input--text-color:#10161A;
+    --chat--input--border:1px solid #DCE2E0;
+    --chat--input--font-size:.95rem;
+    --chat--input--send--button--background:#0B7C42;
+    --chat--input--send--button--color:#ffffff;
+    --chat--input--send--button--background-hover:#06582F;
+
+    --chat--body--background:#F4F7F5;
+    --chat--footer--background:#ffffff;
+    --chat--footer--color:#55606A;
+  }
+  /* the widget ships with rounded corners on some elements regardless of the
+     radius variable, so square them off to match the site */
+  #n8n-chat .chat-message,
+  #n8n-chat .chat-window,
+  #n8n-chat .chat-inputs textarea,
+  #n8n-chat .chat-get-started-button{ border-radius:0 !important; }
+  #n8n-chat .chat-message-from-user{ font-weight:500; }
+  #n8n-chat{ font-family:"IBM Plex Sans",system-ui,sans-serif; }
+
+  /* keep the type box visible and usable: it must never be collapsed by the
+     message list growing, and it needs a real border so it reads as a field */
+  #n8n-chat .chat-layout{ display:flex; flex-direction:column; height:100%; }
+  #n8n-chat .chat-body{ flex:1 1 auto; min-height:0; overflow-y:auto; }
+  #n8n-chat .chat-footer{ flex:0 0 auto; display:block !important;
+    border-top:1px solid #DCE2E0; background:#ffffff; }
+  #n8n-chat .chat-inputs{ display:flex !important; align-items:flex-end; gap:8px;
+    padding:10px 12px; }
+  #n8n-chat .chat-inputs textarea{
+    display:block !important; flex:1 1 auto; width:100%;
+    min-height:44px; max-height:120px; resize:none;
+    padding:12px 13px; font-family:inherit; font-size:.95rem; line-height:1.4;
+    color:#10161A; background:#ffffff; border:1px solid #DCE2E0;
+  }
+  #n8n-chat .chat-inputs textarea::placeholder{ color:#8A959C; }
+  #n8n-chat .chat-inputs textarea:focus{ outline:2px solid rgba(11,124,66,.25);
+    outline-offset:0; border-color:#0B7C42; }
+  #n8n-chat .chat-inputs-controls,
+  #n8n-chat .chat-input-send-button{ flex:0 0 auto; }
+</style>
+<script type="module">
+  import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+  createChat({
+    webhookUrl: 'https://mcgeeweb.app.n8n.cloud/webhook/arena-assistant/chat',
+    mode: 'window',
+    showWelcomeScreen: false,
+    initialMessages: [
+      'Hi \u2014 I can check dates and answer questions about hiring the Arena.',
+      'What date are you looking at?'
+    ],
+    i18n: { en: {
+      title: 'Arena enquiries',
+      subtitle: 'Availability, spaces and technical specs',
+      getStarted: 'New conversation',
+      inputPlaceholder: 'Ask about a date\u2026',
+      footer: ''
+    }}
+  });
+</script>
+</body>
+</html>

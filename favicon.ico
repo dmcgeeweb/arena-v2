@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Availability &mdash; National Basketball Arena</title>
+<meta name="description" content="Check which dates are free at the National Basketball Arena and enquire about the day you need.">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0B7C42">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#0B7C42; --green-dk:#06582F; --green-lt:#E7F1EA;
+  --ink:#10161A; --ink-60:#55606A; --line:#DCE2E0;
+  --paper:#FFFFFF; --paper-2:#F4F7F5; --maple:#C4863C; --red:#C3341F; --red-lt:#FBE6E2;
+  --display:"Outfit",system-ui,sans-serif;
+  --body:"IBM Plex Sans",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --wrap:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.04;letter-spacing:-.01em;text-transform:uppercase}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--green);display:flex;align-items:center;gap:10px}
+.eyebrow::after{content:"";height:1px;flex:1;background:var(--line)}
+.mark{display:block;flex-shrink:0}
+.masthead{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.masthead .wrap{display:flex;align-items:center;gap:26px;height:76px;position:relative}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand b{font-family:var(--display);font-weight:700;font-size:13.5px;letter-spacing:.06em;text-transform:uppercase;line-height:1.18}
+.brand span{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.15em;color:var(--ink-60);font-weight:400;text-transform:none}
+nav{margin-left:auto;display:flex;gap:24px}
+nav a{font-size:14px;text-decoration:none;color:var(--ink-60);font-weight:500;padding:4px 0;border-bottom:2px solid transparent;transition:.15s}
+nav a:hover,nav a:focus-visible{color:var(--ink);border-bottom-color:var(--green)}
+nav a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--green)}
+.btn{display:inline-block;font-family:var(--body);font-weight:600;font-size:15px;background:var(--green);color:#fff;text-decoration:none;padding:12px 22px;border:0;cursor:pointer;transition:.15s;text-align:center}
+.btn:hover,.btn:focus-visible{background:var(--green-dk)}
+.btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--ink);color:#fff}
+.menu-btn{display:none;margin-left:auto;background:none;border:1px solid var(--line);padding:8px 12px;font-family:var(--mono);font-size:12px;cursor:pointer}
+.page-head{padding:clamp(40px,6vw,68px) 0 clamp(28px,4vw,44px)}
+.page-head h1{font-size:clamp(34px,4.6vw,58px);font-weight:800;margin-top:16px}
+.page-head p{margin-top:18px;color:var(--ink-60);max-width:56ch}
+.page-head .cta{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
+footer{background:var(--ink);color:#fff;padding:56px 0 34px;margin-top:clamp(56px,7vw,96px)}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}
+footer h4{font-family:var(--mono);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:#8A959C;margin-bottom:14px;font-weight:400}
+footer a{display:block;color:#fff;text-decoration:none;font-size:14.5px;padding:5px 0;opacity:.85}
+footer a:hover{opacity:1;text-decoration:underline}
+.colophon{grid-column:1/-1;border-top:1px solid #262E34;margin-top:24px;padding-top:20px;font-family:var(--mono);font-size:11px;color:#8A959C;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (max-width:920px){
+  footer .wrap{grid-template-columns:1fr 1fr}
+  nav{display:none}
+  nav.open{display:flex;position:absolute;top:76px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:8px 24px 20px;border-bottom:1px solid var(--line);z-index:60}
+  nav.open a{padding:12px 0;border-bottom:1px solid var(--line)}
+  .menu-btn{display:block}
+  .masthead .btn{display:none}
+}
+
+.ev-tag{display:inline-block;font-family:var(--mono);font-size:10px;letter-spacing:.13em;text-transform:uppercase;
+  padding:4px 9px;color:#fff;background:var(--green)}
+.tag-sport{background:#57A97B}.tag-conf{background:var(--ink)}.tag-expo{background:var(--maple)}
+.tag-private{background:#B7BFBC;color:var(--ink)}
+.tix{border:1px solid var(--line);background:var(--paper-2);padding:18px;display:flex;flex-direction:column;gap:14px}
+.tix-price{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap}
+.tix-price span{font-family:var(--mono);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-60)}
+.tix-price b{font-family:var(--display);font-weight:800;font-size:30px;line-height:1}
+.tix .btn{width:100%}
+.tix.out{background:var(--red-lt);border-color:var(--red)}
+.tix.out .tix-price span{color:var(--red)}
+.tix.out .tix-price b{color:var(--red);text-decoration:line-through;text-decoration-thickness:2px;text-underline-offset:3px}
+.soldout{display:block;width:100%;background:var(--red);color:#fff;font-family:var(--display);font-weight:800;
+  font-size:15px;letter-spacing:.12em;text-transform:uppercase;padding:13px 10px;text-align:center;cursor:not-allowed}
+
+.legend-row{display:flex;flex-wrap:wrap;gap:10px 22px;padding:20px 0 0;border-top:1px solid var(--line);
+  font-family:var(--mono);font-size:11px;letter-spacing:.04em;color:var(--ink-60)}
+.legend-row li{list-style:none;display:flex;align-items:center;gap:8px}
+.key{width:15px;height:15px;flex:0 0 auto;border:1px solid var(--line)}
+.key-free{background:#fff}.key-bball{background:var(--green)}.key-sport{background:#57A97B}
+.key-conf{background:var(--ink)}.key-expo{background:var(--maple)}.key-private{background:#B7BFBC}
+.months{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:clamp(28px,4vw,52px);padding:clamp(32px,4vw,48px) 0}
+.cal h2{font-size:20px;padding-bottom:12px;border-bottom:2px solid var(--ink)}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;margin-top:12px}
+.dow{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-60);text-align:center;padding:6px 0}
+.day{position:relative;min-height:74px;border:1px solid var(--line);padding:5px 6px;font-size:12px;
+  display:block;text-decoration:none;text-align:left;font-family:inherit;color:inherit;background:#fff;width:100%}
+.day .n{font-family:var(--mono);font-size:11px;color:var(--ink-60);display:block}
+.day.pad{border-color:transparent;background:transparent}
+a.day.free:hover,a.day.free:focus-visible{background:var(--green-lt);border-color:var(--green)}
+a.day.free .go{position:absolute;left:6px;right:6px;bottom:6px;font-family:var(--mono);font-size:9.5px;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--green);opacity:0;transition:.15s}
+a.day.free:hover .go,a.day.free:focus-visible .go{opacity:1}
+button.day.busy{cursor:pointer;color:#fff;transition:.15s}
+button.day.busy:hover,button.day.busy:focus-visible{filter:brightness(1.12)}
+.day.busy .n{color:rgba(255,255,255,.75)}
+.day.busy .ev{display:block;margin-top:4px;font-size:11px;line-height:1.25;font-weight:500}
+.cat-bball{background:var(--green);border-color:var(--green)}
+.cat-sport{background:#57A97B;border-color:#57A97B}
+.cat-conf{background:var(--ink);border-color:var(--ink)}
+.cat-expo{background:var(--maple);border-color:var(--maple)}
+.cat-private{background:#B7BFBC;border-color:#B7BFBC}
+.cat-private .ev,.cat-private .n{color:var(--ink)!important}
+.cal-foot{border-top:1px solid var(--line);padding-top:28px;display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:center}
+.cal-foot p{color:var(--ink-60);font-size:15.5px}
+/* event detail dialog */
+dialog.ev-dlg{border:0;padding:0;width:min(520px,calc(100% - 32px));background:#fff;color:var(--ink);
+  box-shadow:0 24px 70px rgba(16,22,26,.3)}
+dialog.ev-dlg::backdrop{background:rgba(16,22,26,.55)}
+.dlg-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;
+  padding:20px 22px;border-bottom:1px solid var(--line)}
+.dlg-date{font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-60)}
+.dlg-close{background:none;border:1px solid var(--line);font-family:var(--mono);font-size:11px;
+  letter-spacing:.08em;padding:7px 11px;cursor:pointer;flex:0 0 auto}
+.dlg-close:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.dlg-body{padding:22px}
+.dlg-body h3{font-size:22px;text-transform:none;letter-spacing:-.005em;margin-top:11px}
+.dlg-when{font-family:var(--mono);font-size:11.5px;color:var(--ink-60);margin-top:8px}
+.dlg-body p.blurb{margin-top:14px;font-size:15.5px;color:var(--ink-60)}
+.dlg-body .tix{margin-top:20px}
+.dlg-more{display:block;margin-top:16px;font-size:14px;color:var(--green);font-weight:600}
+@media (max-width:720px){.cal-foot{grid-template-columns:1fr}.day{min-height:60px}}
+.loading{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-60);padding:40px 0}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="National Basketball Arena, home">
+      <svg class="mark" width="44" height="44" viewBox="0 0 100 100" aria-hidden="true">
+        <rect width="100" height="100" fill="#0B7C42"/>
+        <g clip-path="url(#bccal)">
+          <circle cx="50" cy="50" r="34" fill="#fff"/>
+          <g stroke="#0B7C42" fill="none">
+            <path d="M34 16 C 20 34, 20 66, 34 84" stroke-width="2.2"/>
+            <path d="M42 15 C 32 34, 32 66, 42 85" stroke-width="2.6"/>
+            <path d="M50 15 C 46 34, 46 66, 50 85" stroke-width="3"/>
+            <path d="M58 15 C 60 34, 60 66, 58 85" stroke-width="3.4"/>
+            <path d="M66 16 C 74 34, 74 66, 66 84" stroke-width="3.8"/>
+            <path d="M74 20 C 86 36, 86 64, 74 80" stroke-width="4.2"/>
+            <path d="M80 25 C 94 38, 94 62, 80 75" stroke-width="4.6"/>
+          </g>
+        </g>
+        <defs><clipPath id="bccal"><circle cx="50" cy="50" r="34"/></clipPath></defs>
+      </svg>
+      <b>National<br>Basketball Arena<span>Tymon Park &middot; Dublin 24</span></b>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="index.html#spaces">Spaces</a>
+      <a href="index.html#spec">Technical</a>
+      <a href="redevelopment.html">Redevelopment</a>
+      <a href="whats-on.html">What&rsquo;s on</a>
+      <a href="calendar.html" aria-current="page">Availability</a>
+    </nav>
+    <a class="btn" href="index.html#enquire">Contact us</a>
+  </div>
+</header>
+<main>
+  <div class="wrap page-head">
+    <p class="eyebrow">Availability</p>
+    <h1>See what&rsquo;s free,<br>then check your date</h1>
+    <p>Confirmed bookings are shown below &mdash; select one for details and tickets. Anything unmarked is open, and choosing a free day carries the date straight through to the enquiry form.</p>
+    <div class="cta">
+      <a class="btn" href="index.html#enquire">Check a date</a>
+      <a class="btn btn-ghost" href="whats-on.html">What&rsquo;s on</a>
+    </div>
+    <ul class="legend-row">
+      <li><span class="key key-free"></span>Available</li>
+      <li><span class="key key-bball"></span>Basketball</li>
+      <li><span class="key key-sport"></span>Other sport</li>
+      <li><span class="key key-conf"></span>Conference</li>
+      <li><span class="key key-expo"></span>Exhibition</li>
+      <li><span class="key key-private"></span>Private booking</li>
+    </ul>
+  </div>
+
+  <div class="wrap">
+    <div class="months" id="months">
+      <p class="loading" id="calLoading">Loading availability&hellip;</p>
+    </div><div class="cal"><h2>October 2026</h2><div class="cal-grid"><span class="dow">Mon</span><span class="dow">Tue</span><span class="dow">Wed</span><span class="dow">Thu</span><span class="dow">Fri</span><span class="dow">Sat</span><span class="dow">Sun</span><div class="day pad"></div><div class="day pad"></div><div class="day pad"></div><a class="day free" href="index.html?date=2026-10-01#enquire"><span class="n">1</span><span class="go">Check &rarr;</span></a><a class="day free" href="index.html?date=2026-10-02#enquire"><span class="n">2</span><span class="go">Check &rarr;</span></a><button type="button" class="day busy cat-bball" data-ev="eanna-star"><span class="n">3</span><span class="ev">&Eacute;anna v Belfast Star</span></button><a class="day free" href="index.html?date=2026-10-04#enquire"><span class="n">4</span><span class="go">Check &rarr;</span></a><a class="day free" href="index.html?date=2026-10-05#enquire"><span class="n">5</span><span class="go">Check &rarr;</span></a><a class="day free" href="index.html?date=2026-10-06#enquire"><span class="n">6</span><span class="go">Check &rarr;</span></a><a class="day free" href="index.html?date=2026-10-07#enquire"><span class="n">7</span><span class="go">Check &rarr;</span></a><button type="button" class="day busy cat-conf" data-ev="founders"><span class="n">8</span><span class="ev">Founders Summit</span></button><a class="day free" href="index.html?date=2026-10-09#enquire"><span class="n">9</span><span class="go">Check &rarr;</span></a><a class="day free" href="index.html?date=2026-10-10#enquire"><span class="n">10</span><span class="go">Check &rarr;</span></a><a class="day free" href="index.html?date=2026-10-11#enquire"><span class="n">11</span><span class="go">Check &rarr;</span></a><a class="day free" href="index.html?date=2026-10-12#enquire"><span class="n">12</span><span class="go">Check &rarr;</span></a><a class="day free" href="index.html?date=2026-10-13#enquire"><span class="n">13</span><span class="go">Check &rarr;</span></a><a class="day free" href="index.html?date=2026-10-14#enquire"><span class="n">14</span><span class="go">Check &rarr;</span></a><a class="day free" href="index.html?date=2026-10-15#enquire"><span class="n">15</span><span class="go">Check &rarr;</span></a><a class="day free" href="index.html?date=2026-10-16#enquire"><span class="n">16</span><span class="go">Check &rarr;</span></a><a class="day free" href="index.html?date=2026-10-17#enquire"><span class="n">17</span><span class="go">Check &rarr;</span></a><a class="day free" href="index.html?date=2026-10-18#enquire"><span class="n">18</span><span class="go">Check &rarr;</span></a><button type="button" class="day busy cat-private" data-ev="private-2"><span class="n">19</span><span class="ev">Private booking</span></button><a class="day free" href="index.html?date=2026-10-20#enquire"><span class="n">20</span><span class="go">Check &rarr;</span></a><a class="day free" href="index.html?date=2026-10-21#enquire"><span class="n">21</span><span class="go">Check &rarr;</span></a><a class="day free" href="index.html?date=2026-10-22#enquire"><span class="n">22</span><span class="go">Check &rarr;</span></a><a class="day free" href="index.html?date=2026-10-23#enquire"><span class="n">23</span><span class="go">Check &rarr;</span></a><button type="button" class="day busy cat-expo" data-ev="brick-show"><span class="n">24</span><span class="ev">Dublin Brick Show</span></button><a class="day free" href="index.html?date=2026-10-25#enquire"><span class="n">25</span><span class="go">Check &rarr;</span></a><a class="day free" href="index.html?date=2026-10-26#enquire"><span class="n">26</span><span class="go">Check &rarr;</span></a><a class="day free" href="index.html?date=2026-10-27#enquire"><span class="n">27</span><span class="go">Check &rarr;</span></a><a class="day free" href="index.html?date=2026-10-28#enquire"><span class="n">28</span><span class="go">Check &rarr;</span></a><a class="day free" href="index.html?date=2026-10-29#enquire"><span class="n">29</span><span class="go">Check &rarr;</span></a><a class="day free" href="index.html?date=2026-10-30#enquire"><span class="n">30</span><span class="go">Check &rarr;</span></a><button type="button" class="day busy cat-bball" data-ev="cup-semis"><span class="n">31</span><span class="ev">Cup Semi-Finals</span></button><div class="day pad"></div></div></div></div>
+    <div class="cal-foot">
+      <p>Holding a date provisionally is free, and we&rsquo;ll hold it for 14 days while you confirm. Private bookings are listed without detail at the client&rsquo;s request &mdash; the venue is simply unavailable those days.</p>
+      <a class="btn" href="index.html#enquire">Check a date</a>
+    </div>
+  </div>
+</main>
+
+<dialog class="ev-dlg" id="evDlg" aria-labelledby="dlgTitle">
+  <div class="dlg-top">
+    <span class="dlg-date" id="dlgDate"></span>
+    <button type="button" class="dlg-close" id="dlgClose">Close</button>
+  </div>
+  <div class="dlg-body" id="dlgBody"></div>
+</dialog>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <h4>National Basketball Arena</h4>
+      <p style="font-size:15px;line-height:1.6;opacity:.85">Tymon Park, Dublin, D24 N449<br>+353 1 459 0211<br>arenabookings@ireland.basketball</p>
+    </div>
+    <div>
+      <h4>Hire the venue</h4>
+      <a href="calendar.html">Availability</a>
+      <a href="index.html#spaces">Spaces</a>
+      <a href="index.html#spec">Technical spec</a>
+      <a href="redevelopment.html">Redevelopment</a>
+      <a href="index.html#enquire">Check a date</a>
+    </div>
+    <div>
+      <h4>Basketball</h4>
+      <a href="whats-on.html">What&rsquo;s on</a>
+      <a href="https://ireland.basketball/tickets">Tickets</a>
+      <a href="https://ireland.basketball/internationalfixtures">Fixtures</a>
+      <a href="https://ireland.basketball/">Basketball Ireland</a>
+    </div>
+    <div class="colophon">
+      <span>A not-for-profit venue owned by Basketball Ireland</span>
+      <span>Privacy &middot; Accessibility</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var mb=document.getElementById("menuBtn"),nv=document.getElementById("nav");
+  if(mb) mb.addEventListener("click",function(){
+    var open=nv.classList.toggle("open");
+    mb.setAttribute("aria-expanded",String(open));
+    mb.textContent=open?"Close":"Menu";
+  });
+})();
+</script>
+
+<script>
+(function(){
+  var MONTHS=["January","February","March","April","May","June","July",
+              "August","September","October","November","December"];
+  var DOW=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+  var CATCLASS={bball:"cat-bball",sport:"cat-sport",conf:"cat-conf",
+                expo:"cat-expo",private:"cat-private"};
+  var TAGCLASS={bball:"",sport:"tag-sport",conf:"tag-conf",
+                expo:"tag-expo",private:"tag-private"};
+  var CATLABEL={bball:"Basketball",sport:"Sport",conf:"Conference",
+                expo:"Exhibition",private:"Private"};
+
+  var BY_DATE={}, BY_ID={};
+  var dlg=document.getElementById("evDlg"),
+      dDate=document.getElementById("dlgDate"),
+      dBody=document.getElementById("dlgBody"),
+      last=null;
+
+  function iso(d){
+    return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+
+           "-"+String(d.getDate()).padStart(2,"0");
+  }
+  function pretty(s){
+    var p=String(s).split("-");
+    return Number(p[2])+" "+MONTHS[Number(p[1])-1]+" "+p[0];
+  }
+  // text nodes only — never innerHTML with data from the bookings sheet
+  function el(tag,cls,text){
+    var e=document.createElement(tag);
+    if(cls)e.className=cls;
+    if(text!=null)e.textContent=text;
+    return e;
+  }
+
+  function indexEvents(events){
+    events.forEach(function(ev){
+      BY_ID[ev.id]=ev;
+      var d=new Date(ev.start+"T00:00:00"), stop=new Date(ev.end+"T00:00:00");
+      while(d<=stop){ BY_DATE[iso(d)]=ev; d.setDate(d.getDate()+1); }
+    });
+  }
+
+  function buildMonth(year,month){
+    var wrap=el("div","cal");
+    wrap.appendChild(el("h2",null,MONTHS[month]+" "+year));
+    var grid=el("div","cal-grid");
+    DOW.forEach(function(d){ grid.appendChild(el("span","dow",d)); });
+
+    var first=new Date(year,month,1);
+    var lead=(first.getDay()+6)%7;                 // Monday-first
+    var days=new Date(year,month+1,0).getDate();
+    for(var i=0;i<lead;i++) grid.appendChild(el("div","day pad"));
+
+    for(var n=1;n<=days;n++){
+      var key=iso(new Date(year,month,n)), ev=BY_DATE[key];
+      if(ev){
+        var b=el("button","day busy "+(CATCLASS[ev.category]||""));
+        b.type="button"; b.dataset.ev=ev.id;
+        b.appendChild(el("span","n",n));
+        b.appendChild(el("span","ev",ev.shortLabel||ev.title));
+        b.addEventListener("click",function(){ last=this; openDlg(this.dataset.ev); });
+        grid.appendChild(b);
+      } else {
+        var a=el("a","day free");
+        a.href="index.html?date="+key+"#enquire";
+        a.appendChild(el("span","n",n));
+        a.appendChild(el("span","go","Check \u2192"));
+        grid.appendChild(a);
+      }
+    }
+    wrap.appendChild(grid);
+    return wrap;
+  }
+
+  function openDlg(id){
+    var e=BY_ID[id]; if(!e)return;
+    dDate.textContent = e.end && e.end!==e.start
+      ? pretty(e.start)+" \u2013 "+pretty(e.end) : pretty(e.start);
+    dBody.textContent="";
+
+    dBody.appendChild(el("span","ev-tag "+(TAGCLASS[e.category]||""),
+                         CATLABEL[e.category]||e.category));
+    var h3=el("h3",null,e.title); h3.id="dlgTitle"; dBody.appendChild(h3);
+
+    if(e.public){
+      if(e.time) dBody.appendChild(el("p","dlg-when",e.time));
+      if(e.blurb) dBody.appendChild(el("p","blurb",e.blurb));
+
+      var tix=el("div","tix"+(e.status==="soldout"?" out":""));
+      var pr=el("p","tix-price");
+      pr.appendChild(el("span",null,"From"));
+      pr.appendChild(el("b",null,e.price||""));
+      tix.appendChild(pr);
+      if(e.status==="soldout"){
+        var so=el("span","soldout","Sold out");
+        so.setAttribute("role","status");
+        tix.appendChild(so);
+      } else if(e.ticketUrl){
+        var buy=el("a","btn","Buy tickets");
+        buy.href=e.ticketUrl; buy.rel="noopener";
+        tix.appendChild(buy);
+      }
+      dBody.appendChild(tix);
+
+      var more=el("a","dlg-more","See all upcoming events \u2192");
+      more.href="whats-on.html"; dBody.appendChild(more);
+    } else {
+      dBody.appendChild(el("p","blurb",
+        "The Arena is booked privately on this date and is not available for hire. "+
+        "No details are published at the client\u2019s request."));
+      var alt=el("a","dlg-more","Check a different date \u2192");
+      alt.href="index.html#enquire"; dBody.appendChild(alt);
+    }
+    if(dlg.showModal) dlg.showModal(); else dlg.setAttribute("open","");
+  }
+
+  document.getElementById("dlgClose").addEventListener("click",function(){ dlg.close(); });
+  dlg.addEventListener("click",function(e){ if(e.target===dlg) dlg.close(); });
+  dlg.addEventListener("close",function(){ if(last) last.focus(); });
+
+  // rolling six-month window from today, so the calendar never goes stale
+  fetch("data/events.json",{cache:"no-cache"})
+    .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function(data){
+      indexEvents(data.events||[]);
+      var host=document.getElementById("months");
+      host.textContent="";
+      var now=new Date();
+      for(var i=0;i<6;i++){
+        var d=new Date(now.getFullYear(),now.getMonth()+i,1);
+        host.appendChild(buildMonth(d.getFullYear(),d.getMonth()));
+      }
+    })
+    .catch(function(){
+      var l=document.getElementById("calLoading");
+      if(l) l.textContent="We can\u2019t load availability just now \u2014 "+
+        "please call +353 1 459 0211 or email arenabookings@ireland.basketball.";
+    });
+})();
+</script>
+
+<!-- ============ CHAT ASSISTANT ============ -->
+<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet">
+<style>
+  :root{
+    /* brand */
+    --chat--color-primary:#0B7C42;
+    --chat--color-primary-shade-50:#096F3B;
+    --chat--color-primary-shade-100:#06582F;
+    --chat--color-secondary:#0B7C42;
+    --chat--color-secondary-shade-50:#096F3B;
+    --chat--color-white:#ffffff;
+    --chat--color-light:#F4F7F5;
+    --chat--color-light-shade-50:#EDF1EF;
+    --chat--color-light-shade-100:#DCE2E0;
+    --chat--color-medium:#DCE2E0;
+    --chat--color-dark:#10161A;
+    --chat--color-disabled:#8A959C;
+    --chat--color-typing:#55606A;
+
+    --chat--spacing:1rem;
+    --chat--border-radius:0px;              /* square, like the site */
+    --chat--transition-duration:.15s;
+
+    --chat--window--width:400px;
+    --chat--window--height:600px;
+
+    --chat--header--background:#0B7C42;
+    --chat--header--color:#ffffff;
+    --chat--heading--font-size:1.05rem;
+    --chat--subtitle--font-size:.8rem;
+    --chat--subtitle--line-height:1.5;
+
+    --chat--toggle--background:#0B7C42;
+    --chat--toggle--hover--background:#06582F;
+    --chat--toggle--active--background:#10161A;
+    --chat--toggle--color:#ffffff;
+    --chat--toggle--size:60px;
+
+    /* visitor: white text in a green box */
+    --chat--message--user--background:#0B7C42;
+    --chat--message--user--color:#ffffff;
+    --chat--message--user--border:none;
+
+    /* assistant: black text in a white box */
+    --chat--message--bot--background:#ffffff;
+    --chat--message--bot--color:#10161A;
+    --chat--message--bot--border:1px solid #DCE2E0;
+
+    --chat--message--font-size:.95rem;
+    --chat--message--padding:.85rem 1rem;
+    --chat--message--border-radius:0px;
+    --chat--message-line-height:1.55;
+
+    --chat--textarea--height:52px;
+    --chat--input--background:#ffffff;
+    --chat--input--text-color:#10161A;
+    --chat--input--border:1px solid #DCE2E0;
+    --chat--input--font-size:.95rem;
+    --chat--input--send--button--background:#0B7C42;
+    --chat--input--send--button--color:#ffffff;
+    --chat--input--send--button--background-hover:#06582F;
+
+    --chat--body--background:#F4F7F5;
+    --chat--footer--background:#ffffff;
+    --chat--footer--color:#55606A;
+  }
+  /* the widget ships with rounded corners on some elements regardless of the
+     radius variable, so square them off to match the site */
+  #n8n-chat .chat-message,
+  #n8n-chat .chat-window,
+  #n8n-chat .chat-inputs textarea,
+  #n8n-chat .chat-get-started-button{ border-radius:0 !important; }
+  #n8n-chat .chat-message-from-user{ font-weight:500; }
+  #n8n-chat{ font-family:"IBM Plex Sans",system-ui,sans-serif; }
+
+  /* keep the type box visible and usable: it must never be collapsed by the
+     message list growing, and it needs a real border so it reads as a field */
+  #n8n-chat .chat-layout{ display:flex; flex-direction:column; height:100%; }
+  #n8n-chat .chat-body{ flex:1 1 auto; min-height:0; overflow-y:auto; }
+  #n8n-chat .chat-footer{ flex:0 0 auto; display:block !important;
+    border-top:1px solid #DCE2E0; background:#ffffff; }
+  #n8n-chat .chat-inputs{ display:flex !important; align-items:flex-end; gap:8px;
+    padding:10px 12px; }
+  #n8n-chat .chat-inputs textarea{
+    display:block !important; flex:1 1 auto; width:100%;
+    min-height:44px; max-height:120px; resize:none;
+    padding:12px 13px; font-family:inherit; font-size:.95rem; line-height:1.4;
+    color:#10161A; background:#ffffff; border:1px solid #DCE2E0;
+  }
+  #n8n-chat .chat-inputs textarea::placeholder{ color:#8A959C; }
+  #n8n-chat .chat-inputs textarea:focus{ outline:2px solid rgba(11,124,66,.25);
+    outline-offset:0; border-color:#0B7C42; }
+  #n8n-chat .chat-inputs-controls,
+  #n8n-chat .chat-input-send-button{ flex:0 0 auto; }
+</style>
+<script type="module">
+  import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+  createChat({
+    webhookUrl: 'https://mcgeeweb.app.n8n.cloud/webhook/arena-assistant/chat',
+    mode: 'window',
+    showWelcomeScreen: false,
+    initialMessages: [
+      'Hi \u2014 I can check dates and answer questions about hiring the Arena.',
+      'What date are you looking at?'
+    ],
+    i18n: { en: {
+      title: 'Arena enquiries',
+      subtitle: 'Availability, spaces and technical specs',
+      getStarted: 'New conversation',
+      inputPlaceholder: 'Ask about a date\u2026',
+      footer: ''
+    }}
+  });
+</script>
+</body>
+</html>
